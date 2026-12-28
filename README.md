@@ -40,6 +40,7 @@
 </p>
 
 <h3 align="left">Highlights:</h3>
+
 - ⚡ Built an Agentic AI defect-triaging system on GCP/RAG (80%+ triage time saved, 83% production accuracy)
 - 🏦 Deployed ML creditworthiness &amp; FastAPI microservices (MLflow, JWT QR validation)
 - 🚀 Scaled production systems across Python, FastAPI, Django, Docker, and Kubernetes
