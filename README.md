@@ -1,6 +1,5 @@
 <h3 align="center">Agentic AI &amp; GenAI Engineer | ML &amp; Production Systems (GCP)</h3>
 
-
 - 🔭 Currently working as **Team Lead – Agentic AI** (Virtusa / GCP BICOE), building RAG &amp; multi-agent workflows
 - 🎓 Pursuing **Master's in AI/ML** (Walsh College) · [PGP E-Portfolio](https://olympus.mygreatlearning.com/eportfolio)
 - 👯 Open to collaborating on **Agentic AI, LLM systems, FastAPI microservices, and MLOps**
@@ -31,7 +30,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" alt="fastapi" width="40" height="40" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" alt="django" width="40" height="40" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" alt="gcp" width="40" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="aws" width="40" height="40" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=FF9900" alt="aws" height="40" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="docker" width="40" height="40" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" alt="kubernetes" width="40" height="40" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="postgresql" width="40" height="40" />
